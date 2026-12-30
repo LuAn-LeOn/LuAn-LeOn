@@ -61,13 +61,26 @@ Mi trabajo se centra principalmente en **Python, Odoo, PostgreSQL, Docker y Flut
       <p>✅ Proyecto público y disponible en GitHub.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🐳 odooenv</h3>
+      <h3>🐳 <a href="https://github.com/LuAn-LeOn/odooenv">OdooEnv</a></h3>
       <p>
-        CLI para crear, levantar y administrar entornos de desarrollo Odoo utilizando
-        Docker y PostgreSQL.
+        Herramienta CLI para crear y administrar entornos locales de
+        Odoo Community mediante Docker Compose y PostgreSQL,
+        con detección inteligente de puertos.
       </p>
-      <p><code>Python</code> <code>Odoo</code> <code>Docker</code> <code>PostgreSQL</code></p>
-      <p>🚧 Proyecto actualmente en desarrollo. Próximamente disponible en GitHub.</p>
+      <p>
+        <code>Python</code> 
+        <code>Odoo</code> 
+        <code>Docker</code> 
+        <code>PostgreSQL</code>
+      </p>
+      <p>
+       ✅ Versión pública estable de referencia:
+       <a href="https://github.com/LuAn-LeOn/odooenv/releases/tag/v0.3.2">v0.3.2</a>
+      </p>
+      <p>
+        🔗 <a href="https://github.com/LuAn-LeOn/odooenv">Ver repositorio</a>
+        · <a href="https://github.com/LuAn-LeOn/odooenv/releases">Ver versiones</a>
+      </p>
     </td>
   </tr>
   <tr>
